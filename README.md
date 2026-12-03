@@ -210,3 +210,4 @@ Articles published on 2026-11-27 is updated here is the link:[RESEARCH_REPORT_20
 Articles published on 2026-11-28 is updated here is the link:[RESEARCH_REPORT_2026-11-28.md](./RESEARCH_REPORT_2026-11-28.md)
 Articles published on 2026-11-29 is updated here is the link:[RESEARCH_REPORT_2026-11-29.md](./RESEARCH_REPORT_2026-11-29.md)
 Articles published on 2026-11-30 is updated here is the link:[RESEARCH_REPORT_2026-11-30.md](./RESEARCH_REPORT_2026-11-30.md)
+Articles published on 2026-12-03 is updated here is the link:[RESEARCH_REPORT_2026-12-03.md](./RESEARCH_REPORT_2026-12-03.md)
